@@ -1,0 +1,6 @@
+{
+  "display_name": "建筑工程招标查询",
+  "display_name_en": "Construction Works Tender Search",
+  "description_zh": "按工程专业方向（房屋建筑、市政、公路、水利、装饰装修、机电安装、园林绿化、智能化）结合地区、时间、规模与招标人，查询全国建筑工程类招标公告与中标（成交）结果，输出招标方式、招标控制价或中标金额、报名截止、开标时间与原发布网页，支持导出。",
+  "description_en": "Searches nationwide construction works tenders by discipline — building, municipal, highway, water conservancy, fit-out, MEP installation, landscaping and intelligent systems — together with region, date, scale and buyer, returning tender method, control price or award amount, registration deadline, bid opening time and the source web page."
+}
